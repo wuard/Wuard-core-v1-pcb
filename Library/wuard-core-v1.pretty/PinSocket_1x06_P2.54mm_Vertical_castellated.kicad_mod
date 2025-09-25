@@ -1,0 +1,72 @@
+(module wuard-core:PinSocket_1x06_P2.54mm_Vertical_castellated locked (layer F.Cu) (tedit 605F783A)
+  (descr "Through hole straight socket strip, 1x06, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
+  (tags "Through hole socket strip THT 1x06 2.54mm single row")
+  (fp_text reference J1 (at 1.61544 -1.33604) (layer F.SilkS) hide
+    (effects (font (size 0.5 0.5) (thickness 0.125)))
+  )
+  (fp_text value Conn_01x06_MountingPin (at 1.27 15.494) (layer F.Fab)
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (fp_text user %R (at -1.89992 6.33222 90) (layer F.Fab)
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (fp_line (start -0.00254 13.94714) (end -0.00254 -1.29286) (layer F.Fab) (width 0.1))
+  (fp_line (start 2.53746 13.94714) (end -0.00254 13.94714) (layer F.Fab) (width 0.1))
+  (fp_line (start 2.53746 -0.65786) (end 2.53746 13.94714) (layer F.Fab) (width 0.1))
+  (fp_line (start 1.8923 -1.8161) (end 2.5273 -1.1811) (layer F.Fab) (width 0.1))
+  (fp_line (start -0.0127 -1.8161) (end 1.8923 -1.8161) (layer F.Fab) (width 0.1))
+  (pad 1 thru_hole custom (at 1.26746 -0.02286) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 0)
+    (options (clearance outline) (anchor rect))
+    (primitives
+      (gr_poly (pts
+         (xy -1.325974 -0.85) (xy -0.462988 -0.85) (xy -0.462988 0.85) (xy -1.325974 0.85)) (width 0))
+    ))
+  (pad 1 thru_hole circle (at 0 0) (size 1.2954 1.2954) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 0))
+  (pad 2 thru_hole circle (at 0 2.54) (size 1.2954 1.2954) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 0))
+  (pad 2 thru_hole custom (at 1.26746 2.54) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 0)
+    (options (clearance outline) (anchor circle))
+    (primitives
+      (gr_poly (pts
+         (xy -1.325974 -0.85) (xy 0 -0.85) (xy 0 0.85) (xy -1.325974 0.85)) (width 0))
+    ))
+  (pad 3 thru_hole circle (at 0 5.08) (size 1.2954 1.2954) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 0))
+  (pad 3 thru_hole custom (at 1.26746 5.08) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 0)
+    (options (clearance outline) (anchor circle))
+    (primitives
+      (gr_poly (pts
+         (xy -1.325974 -0.85) (xy 0 -0.85) (xy 0 0.85) (xy -1.325974 0.85)) (width 0))
+    ))
+  (pad 4 thru_hole custom (at 1.26746 7.62) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 0)
+    (options (clearance outline) (anchor circle))
+    (primitives
+      (gr_poly (pts
+         (xy -1.325974 -0.85) (xy 0 -0.85) (xy 0 0.85) (xy -1.325974 0.85)) (width 0))
+    ))
+  (pad 4 thru_hole circle (at 0 7.62) (size 1.2954 1.2954) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 0))
+  (pad 5 thru_hole custom (at 1.26746 10.16) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 0)
+    (options (clearance outline) (anchor circle))
+    (primitives
+      (gr_poly (pts
+         (xy -1.325974 -0.85) (xy 0 -0.85) (xy 0 0.85) (xy -1.325974 0.85)) (width 0))
+    ))
+  (pad 5 thru_hole circle (at 0 10.16) (size 1.2954 1.2954) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 0))
+  (pad 6 thru_hole custom (at 1.26746 12.7) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 2)
+    (options (clearance outline) (anchor circle))
+    (primitives
+      (gr_poly (pts
+         (xy -1.325974 -0.85) (xy 0 -0.85) (xy 0 0.85) (xy -1.325974 0.85)) (width 0))
+    ))
+  (pad 6 thru_hole circle (at 0 12.7) (size 1.2954 1.2954) (drill 1) (layers *.Cu *.Mask)
+    (zone_connect 0))
+)

@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "wuard-core-v1")(type "KiCad")(uri "${KIPRJMOD}/Library/wuard-core-v1.pretty")(options "")(descr ""))
+)

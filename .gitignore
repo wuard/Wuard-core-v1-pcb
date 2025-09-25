@@ -1,0 +1,63 @@
+# Ignore files and folders generated automatically by KiCad
+
+# Project backup and autosave files
+*-backups/
+autosave/
+*.bak
+*.kicad_prl
+*.kicad_pro-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_sym-bak
+*.kicad_mod-bak
+*.tmp
+*.tmp.*
+
+# Netlist plots, and export files
+*.net
+*.xml
+*.tsv
+*.xls
+*.xlsx
+*.json
+*.html
+*.pos
+*.map
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+
+# Simulation (ngspice and similar) files
+*.cache.lib
+*.log
+*.out
+*.raw
+*.ac
+*.noise
+*.op
+*.pz
+*.st
+*.sw*
+*.fft
+
+# Common build or output directories
+build/
+out/
+dist/
+
+# Backup versions of library and footprint tables
+sym-lib-table-bak
+fp-lib-table-bak
+*-sym-lib-table-bak/
+*-fp-lib-table-bak/
+
+# User-specific local preferences (should not be shared in git)
+*.kicad_user
+
+# KiCad 9 Fabrication Toolkit local options (do not version)
+fabrication-toolkit-*.json
+
+# OS-specific junk files
+.DS_Store
+Thumbs.db
