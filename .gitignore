@@ -1,5 +1,5 @@
 # Ignore files and folders generated automatically by KiCad
-
+*.lck
 # Project backup and autosave files
 *-backups/
 autosave/

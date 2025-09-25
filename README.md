@@ -1,5 +1,6 @@
 # 🔐 Wuard Core v1
-
+[![License: CERN-OHL-S](https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue.svg)](LICENSE.txt)
+[![Hardware](https://img.shields.io/badge/Type-Open--Hardware-orange)]()
 ![wuard-cre-v1](./Output/images/wuard-core-v1-name.png)  
 *Wuard Core v1 development board (top view)*
 
@@ -7,10 +8,11 @@
 
 ## 📌 Overview
 
-The **Wuard Core v1** is a compact development board designed by **Wuard** to empower makers, researchers, and developers working on **security** and **cryptography** projects.  
+The **Wuard Core v1** is a compact [HSM](https://en.wikipedia.org/wiki/Hardware_security_module) development board designed to empower makers, researchers, and developers working on **security** and **cryptography** based projects.
+It is one of the first open-source cryptographic coprocessor development boards built around the [Tropic01](https://tropicsquare.com/tropic01) by [TropicSquare](https://tropicsquare.com).  
 
 - **Dimensions:** 19.85 mm × 17.78 mm (0.78 in × 0.7 in)  
-- **Form factor:** Breadboard-friendly  
+- **Form factor:** Breadboard-friendly (pitch: 2.54 mm standard for prototyping) 
 - **Variants:** Available with through-hole pads or pin headers  
 
 ---
@@ -18,27 +20,30 @@ The **Wuard Core v1** is a compact development board designed by **Wuard** to em
 ## ⚙️ Hardware Specifications
 
 - **MCU:** Raspberry Pi RP2354A  
-- **Security Coprocessor:** [Tropic01](https://tropicsquare.com/) by TropicSquare  
+- **Security Coprocessor:** [Tropic01](https://tropicsquare.com/tropic01)
 - **Interfaces:**
-  - ✅ **UART** (TX, RX) for sending commands and interacting with the chip 
-  - ✅ **GPIO** (GPIO) for general propose.
-  - ✅ **WORK LED** (WORK) for indicate that the chip is performing a task. 
+  - ✅ **UART** (TX, RX) for sending commands and interacting with the module. 
+  - ✅ **GPIO** (GPIO) for general purpose input/output.
+  - ✅ **WORK LED** (WORK) indicates when the module performing an operation. 
   - ✅ **SWD** (SWD, SWC) for debugging.
   - ✅ **USB** (D+, D-) for programming.
-  - 🔜 **I²C** (SDA, SCL) support coming soon  
-- **Form factor:** Designed for prototyping and integration on breadboards  
+  - 🔜 **I²C** (SDA, SCL) support coming soon.
+- **Form factor:** Breadboard pitch: 2.54 mm.
+- **Power supply:** Vin (5-8 V) regulated to 3.3 V by onboard LDO. Estimated consumption < 300 mA (to be confirmed).
 
 ---
 
 ## 🔑 Purpose
 
-The goal of this board is to provide a **ready-to-use security development module** for makers and engineers. With the combination of the **RP2354A MCU** and the **Tropic01 secure element**, developers can experiment with **cryptographic operations**, **secure communication**, and **hardware-level security** features.  
+The goal of this board is to provide a **ready-to-use hardware security development module** for makers and engineers. With the combination of the **RP2354A MCU** and the **Tropic01 secure element**, developers can experiment with **cryptographic operations**, **secure communication**, and **hardware-level security** features.  
 
 Examples of potential use cases:  
 - 🔐 Secure key storage   
 - ✍️ Cryptographic signature generation   
 - ✅ Authentication protocols   
-- 🎲 Random number generation   
+- 🎲 Random number generation
+- 🔒 Secure boot prototyping
+- 🌐 IoT device authentication
 
 ---
 
@@ -80,7 +85,7 @@ Top view | Bottom view
 
 ├── **Library/** # Project library containing symbols, footprints, and 3D models of the components used on the board
 
-├── **Output/** # Manufacturing outputs: Bill of Materials (BOM), Gerber files and a KiCad component (symbol, footprint and 3d)
+├── **Output/** # Manufacturing outputs: Bill of Materials (BOM), Gerber files and a KiCad component (symbol, footprint and 3D)
 
 ├── **.kicad_** # KiCad project files (schematics, PCB layout, project settings)
 
@@ -92,7 +97,7 @@ Top view | Bottom view
 
 Inside this repository you will also find a **KiCad component package** ready to use in your own projects.  
 
-📂 Path: `Output/kicad component/`  
+📂 Path: `Output/kicad-component`  
 
 This folder contains:  
 - 📐 **Symbol** – for use in KiCad schematics  
@@ -127,6 +132,6 @@ If you want to improve documentation, firmware, or hardware, feel free to fork t
 
 ![Wuard](./Output/images/wuard-core-v1-wuard.png)
 
-**Wuard** is dedicated to creating open and **accessible solutions for hardware development** focused on security, cryptography, and cryptocurrency.
+**Wuard** is dedicated to creating open and **accessible solutions for hardware development** focused on security via cryptography.
 
 🔗 [Website](https://wuard.io) | ✉️ Contact: info@wuard.io
