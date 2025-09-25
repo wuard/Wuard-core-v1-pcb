@@ -105,8 +105,14 @@ This folder contains:
 
 ## 📜 License
 
-This project is developed by **Wuard**.  
-Check the [LICENSE](./LICENSE) file for more details.  
+Copyright &copy; 2025 Wuard.  
+Developed by Wuard.
+
+This hardware design is licensed under the
+**CERN Open Hardware Licence Version 2 - Strongly Reciprocal**.
+
+You are free to use, modify, manufacture and distribute this project under the
+terms of the [CERN-OHL-S-2.0](LICENSE.txt) license.
 
 ---
 
